@@ -1,0 +1,112 @@
+.cou-ads-perf/playbooks.json
+  h_1c87e44b8ebc13 1-8
+.gitignore
+  h_1c87e44b8ebc13 1-5
+AGENTS.md
+  h_1c87e44b8ebc13 1-44
+README.md
+  h_1c87e44b8ebc13 1-48
+fixtures/automations.json
+  h_1c87e44b8ebc13 1-74
+fixtures/real-sessions.json
+  h_1c87e44b8ebc13 1-312
+fixtures/sessions.json
+  h_1c87e44b8ebc13 1-627
+package.json
+  h_1c87e44b8ebc13 1-31
+pnpm-lock.yaml
+  h_1c87e44b8ebc13 1-790
+src/actions.ts
+  h_1c87e44b8ebc13 1-445
+src/api/devin.ts
+  h_1c87e44b8ebc13 1-207
+src/app.tsx
+  h_1c87e44b8ebc13 1-51
+src/cli.tsx
+  h_1c87e44b8ebc13 1-271
+src/components/TextField.tsx
+  h_1c87e44b8ebc13 1-69
+src/components/ui.tsx
+  h_1c87e44b8ebc13 1-164
+src/config.ts
+  h_1c87e44b8ebc13 1-134
+src/format.ts
+  h_1c87e44b8ebc13 1-87
+src/git.ts
+  h_1c87e44b8ebc13 1-210
+src/launch.ts
+  h_1c87e44b8ebc13 1-84
+src/onboarding.ts
+  h_1c87e44b8ebc13 1-82
+src/playbooks.ts
+  h_1c87e44b8ebc13 1-70
+src/remediation.ts
+  h_1c87e44b8ebc13 1-279
+src/rrule.ts
+  h_1c87e44b8ebc13 1-184
+src/screens/Adjust.tsx
+  h_1c87e44b8ebc13 1-115
+src/screens/Checkout.tsx
+  h_1c87e44b8ebc13 1-184
+src/screens/Deploy.tsx
+  h_1c87e44b8ebc13 1-263
+src/screens/PlaybookEdit.tsx
+  h_1c87e44b8ebc13 1-71
+src/screens/Resolve.tsx
+  h_1c87e44b8ebc13 1-111
+src/screens/SessionDetail.tsx
+  h_1c87e44b8ebc13 1-182
+src/screens/SessionList.tsx
+  h_1c87e44b8ebc13 1-299
+src/screens/Settings.tsx
+  h_1c87e44b8ebc13 1-296
+src/screens/Setup.tsx
+  h_1c87e44b8ebc13 1-286
+src/store.ts
+  h_1c87e44b8ebc13 1-88
+src/template.ts
+  h_1c87e44b8ebc13 1-104
+src/types.ts
+  h_1c87e44b8ebc13 1-117
+test/actions.test.ts
+  h_1c87e44b8ebc13 1-767
+test/api.test.ts
+  h_1c87e44b8ebc13 1-230
+test/cli.test.ts
+  h_1c87e44b8ebc13 1-107
+test/config.test.ts
+  h_1c87e44b8ebc13 1-122
+test/deploy.test.ts
+  h_1c87e44b8ebc13 1-80
+test/format.test.ts
+  h_1c87e44b8ebc13 1-194
+test/git.test.ts
+  h_1c87e44b8ebc13 1-203
+test/launch.test.ts
+  h_1c87e44b8ebc13 1-56
+test/onboarding.test.ts
+  h_1c87e44b8ebc13 1-87
+test/playbooks.test.ts
+  h_1c87e44b8ebc13 1-78
+test/remediation.test.ts
+  h_1c87e44b8ebc13 1-233
+test/rrule.test.ts
+  h_1c87e44b8ebc13 1-93
+test/settings.test.ts
+  h_1c87e44b8ebc13 1-16
+test/template.test.ts
+  h_1c87e44b8ebc13 1-54
+tsconfig.json
+  h_1c87e44b8ebc13 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8ced603c8557477467fb101468ce06c685e0c2a6",
+  "prompts": {},
+  "humans": {
+    "h_1c87e44b8ebc13": {
+      "author": "WesternConcrete <248786709+beta-devin-ai-integration[bot]@users.noreply.github.com>"
+    }
+  }
+}

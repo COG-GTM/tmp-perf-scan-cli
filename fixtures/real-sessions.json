@@ -1,0 +1,312 @@
+[
+ {
+  "session_id": "4ea76f7425d64af8a893fc92daf3cf31",
+  "url": "https://app.devin.ai/sessions/4ea76f7425d64af8a893fc92daf3cf31",
+  "status": "suspended",
+  "title": "perf-fix: memoize collectibles to stop NFT metadata refetch per render (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415802,
+  "updated_at": 1789417626,
+  "is_archived": false,
+  "acus_consumed": 0.18651085295120887,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "093b89e5fe8640a19c7f98f76cd7cb9b",
+  "url": "https://app.devin.ai/sessions/093b89e5fe8640a19c7f98f76cd7cb9b",
+  "status": "suspended",
+  "title": "perf-fix: reference-equality selectors in tokenListController (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415802,
+  "updated_at": 1789417631,
+  "is_archived": false,
+  "acus_consumed": 0.18993624386946162,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "0149c9895fb842a795763acf88399adc",
+  "url": "https://app.devin.ai/sessions/0149c9895fb842a795763acf88399adc",
+  "status": "suspended",
+  "title": "perf-fix: hoist useEarnTokens out of per-row TokenListItem (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415802,
+  "updated_at": 1789417636,
+  "is_archived": false,
+  "acus_consumed": 0.19504043808710558,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "21d8492c2ad44c7896e72d544611503c",
+  "url": "https://app.devin.ai/sessions/21d8492c2ad44c7896e72d544611503c",
+  "status": "suspended",
+  "title": "perf-fix: start NetworkSelector Sentry span once per mount (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415801,
+  "updated_at": 1789417630,
+  "is_archived": false,
+  "acus_consumed": 0.19044269748951473,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "af0d6bdfc40746bb974dbeabfeb17c0b",
+  "url": "https://app.devin.ai/sessions/af0d6bdfc40746bb974dbeabfeb17c0b",
+  "status": "suspended",
+  "title": "perf-fix: O(n) dedup + early-exit in Asset normalizeTransactions (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415799,
+  "updated_at": 1789417623,
+  "is_archived": false,
+  "acus_consumed": 0.18652138357501719,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "322a729e0d85446cba0ee2317fdebd52",
+  "url": "https://app.devin.ai/sessions/322a729e0d85446cba0ee2317fdebd52",
+  "status": "suspended",
+  "title": "perf-fix: add deps array to Wallet notification-settings effect (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415799,
+  "updated_at": 1789417632,
+  "is_archived": false,
+  "acus_consumed": 0.25674493500707307,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "f0cc2373f39a496d93e6d4ca814e86c5",
+  "url": "https://app.devin.ai/sessions/f0cc2373f39a496d93e6d4ca814e86c5",
+  "status": "suspended",
+  "title": "perf-fix: fix ENS reverse-lookup cache key mismatch (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415799,
+  "updated_at": 1789417621,
+  "is_archived": false,
+  "acus_consumed": 0.18364848138006687,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "bug_fixing",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "b84770e69f164adf847b072bfeff2170",
+  "url": "https://app.devin.ai/sessions/b84770e69f164adf847b072bfeff2170",
+  "status": "suspended",
+  "title": "perf-fix: cache isSmartContractAddress eth_getCode results (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415798,
+  "updated_at": 1789417623,
+  "is_archived": false,
+  "acus_consumed": 0.18564690692652602,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "b5335b0de40b489cb6fe213de130aea6",
+  "url": "https://app.devin.ai/sessions/b5335b0de40b489cb6fe213de130aea6",
+  "status": "suspended",
+  "title": "perf-fix: unsubscribe all BackgroundBridge listeners on disconnect (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415798,
+  "updated_at": 1789417619,
+  "is_archived": false,
+  "acus_consumed": 0.25253217921756654,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "bug_fixing",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "b7bc4b29a56d4e3d8a8a5d0fb74af3dd",
+  "url": "https://app.devin.ai/sessions/b7bc4b29a56d4e3d8a8a5d0fb74af3dd",
+  "status": "suspended",
+  "title": "perf-fix: cache chains.json in useIsOriginalNativeTokenSymbol (CRITICAL)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415697,
+  "updated_at": 1789417518,
+  "is_archived": false,
+  "acus_consumed": 0.22644347409127227,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ }
+]

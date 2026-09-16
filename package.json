@@ -1,0 +1,31 @@
+{
+  "name": "cou-ads-perf",
+  "version": "0.1.0",
+  "description": "TUI for browsing tagged Devin sessions, inspecting them, checking out their PRs, and launching devin CLI sessions from saved playbooks",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "cou-ads-perf": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.tsx",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test 'test/**/*.test.ts'"
+  },
+  "dependencies": {
+    "ink": "7.1.1",
+    "ink-spinner": "5.0.0",
+    "open": "11.0.3",
+    "react": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.2",
+    "@types/react": "19.2.18",
+    "tsx": "4.23.13",
+    "typescript": "5.9.3"
+  }
+}

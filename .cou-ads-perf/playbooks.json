@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "deploy": {
+    "name": "Resume cloud fix locally",
+    "prompt": "Continue Devin cloud session {{session_url}} locally in {{repo_path}} ({{repo}}). Its PR branch ({{pr_url}}, {{pr_state}}) should already be checked out here.\n\nFinding {{finding_id}} ({{severity}}, scan {{scan_id}}): {{finding_title}}\nIssue: {{issue}}\nSuggested improvement: {{suggested_improvement}}\nAdditional context: {{additional_context}}\nFiles: {{files}}\nCloud record status: {{record_status}}\n\nReview the branch diff against the finding, fix anything incomplete or incorrect, keep the change minimal and behavior-preserving, and run the relevant tests and lint for touched files. Do not push. Finish with a short summary of what you changed and what is left, so the work can be handed back to the cloud with /handoff.",
+    "updatedAt": "2026-09-15T05:05:29.166Z"
+  }
+}

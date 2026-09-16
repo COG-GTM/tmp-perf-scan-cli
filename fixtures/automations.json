@@ -1,0 +1,74 @@
+[
+  {
+    "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+    "name": "Metamask Perf Scan",
+    "enabled": true,
+    "triggers": [
+      {
+        "trigger_id": "trig-scan-weekly",
+        "event_type": "schedule:recurring",
+        "conditions": {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "rrule",
+                  "operator": "recurrence",
+                  "value": "DTSTART;TZID=America/Los_Angeles:19700101T000000\nRRULE:FREQ=WEEKLY;BYDAY=MO;BYHOUR=9;BYMINUTE=0"
+                }
+              ]
+            }
+          ]
+        },
+        "replies": []
+      }
+    ],
+    "last_invocation": { "fired_at": 1789412400, "status": "succeeded" },
+    "latest_session_url": "https://app.devin.ai/sessions/a4f9cc85f6ea4bd88e05a31486491133"
+  },
+  {
+    "automation_id": "auto-c28010aa370a48b4929d56304f2c70aa",
+    "name": "Metamask Perf Remediation Dispatch",
+    "enabled": true,
+    "triggers": [
+      {
+        "trigger_id": "trig-dispatch-1320",
+        "event_type": "schedule:recurring",
+        "conditions": {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "rrule",
+                  "operator": "recurrence",
+                  "value": "DTSTART;TZID=America/Los_Angeles:19700101T000000\nRRULE:FREQ=DAILY;BYHOUR=13;BYMINUTE=20"
+                }
+              ]
+            }
+          ]
+        },
+        "replies": []
+      },
+      {
+        "trigger_id": "trig-dispatch-2120",
+        "event_type": "schedule:recurring",
+        "conditions": {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "rrule",
+                  "operator": "recurrence",
+                  "value": "DTSTART;TZID=America/Los_Angeles:19700101T000000\nRRULE:FREQ=DAILY;BYHOUR=21;BYMINUTE=20"
+                }
+              ]
+            }
+          ]
+        },
+        "replies": []
+      }
+    ],
+    "last_invocation": { "fired_at": 1789415400, "status": "succeeded" },
+    "latest_session_url": "https://app.devin.ai/sessions/520868e8210544f185c50ddf54d68d10"
+  }
+]

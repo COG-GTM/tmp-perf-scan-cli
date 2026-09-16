@@ -1,0 +1,627 @@
+[
+ {
+  "session_id": "4ea76f7425d64af8a893fc92daf3cf31",
+  "url": "https://app.devin.ai/sessions/4ea76f7425d64af8a893fc92daf3cf31",
+  "status": "suspended",
+  "title": "perf-fix: memoize collectibles to stop NFT metadata refetch per render (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415802,
+  "updated_at": 1789417626,
+  "is_archived": false,
+  "acus_consumed": 0.18651085295120887,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "093b89e5fe8640a19c7f98f76cd7cb9b",
+  "url": "https://app.devin.ai/sessions/093b89e5fe8640a19c7f98f76cd7cb9b",
+  "status": "suspended",
+  "title": "perf-fix: reference-equality selectors in tokenListController (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415802,
+  "updated_at": 1789417631,
+  "is_archived": false,
+  "acus_consumed": 0.18993624386946162,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "0149c9895fb842a795763acf88399adc",
+  "url": "https://app.devin.ai/sessions/0149c9895fb842a795763acf88399adc",
+  "status": "suspended",
+  "title": "perf-fix: hoist useEarnTokens out of per-row TokenListItem (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415802,
+  "updated_at": 1789417636,
+  "is_archived": false,
+  "acus_consumed": 0.19504043808710558,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "21d8492c2ad44c7896e72d544611503c",
+  "url": "https://app.devin.ai/sessions/21d8492c2ad44c7896e72d544611503c",
+  "status": "suspended",
+  "title": "perf-fix: start NetworkSelector Sentry span once per mount (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415801,
+  "updated_at": 1789417630,
+  "is_archived": false,
+  "acus_consumed": 0.19044269748951473,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "af0d6bdfc40746bb974dbeabfeb17c0b",
+  "url": "https://app.devin.ai/sessions/af0d6bdfc40746bb974dbeabfeb17c0b",
+  "status": "suspended",
+  "title": "perf-fix: O(n) dedup + early-exit in Asset normalizeTransactions (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415799,
+  "updated_at": 1789417623,
+  "is_archived": false,
+  "acus_consumed": 0.18652138357501719,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "322a729e0d85446cba0ee2317fdebd52",
+  "url": "https://app.devin.ai/sessions/322a729e0d85446cba0ee2317fdebd52",
+  "status": "suspended",
+  "title": "perf-fix: add deps array to Wallet notification-settings effect (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415799,
+  "updated_at": 1789417632,
+  "is_archived": false,
+  "acus_consumed": 0.25674493500707307,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "f0cc2373f39a496d93e6d4ca814e86c5",
+  "url": "https://app.devin.ai/sessions/f0cc2373f39a496d93e6d4ca814e86c5",
+  "status": "suspended",
+  "title": "perf-fix: fix ENS reverse-lookup cache key mismatch (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415799,
+  "updated_at": 1789417621,
+  "is_archived": false,
+  "acus_consumed": 0.18364848138006687,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "bug_fixing",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "b84770e69f164adf847b072bfeff2170",
+  "url": "https://app.devin.ai/sessions/b84770e69f164adf847b072bfeff2170",
+  "status": "suspended",
+  "title": "perf-fix: cache isSmartContractAddress eth_getCode results (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415798,
+  "updated_at": 1789417623,
+  "is_archived": false,
+  "acus_consumed": 0.18564690692652602,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "b5335b0de40b489cb6fe213de130aea6",
+  "url": "https://app.devin.ai/sessions/b5335b0de40b489cb6fe213de130aea6",
+  "status": "suspended",
+  "title": "perf-fix: unsubscribe all BackgroundBridge listeners on disconnect (HIGH)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415798,
+  "updated_at": 1789417619,
+  "is_archived": false,
+  "acus_consumed": 0.25253217921756654,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "bug_fixing",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "b7bc4b29a56d4e3d8a8a5d0fb74af3dd",
+  "url": "https://app.devin.ai/sessions/b7bc4b29a56d4e3d8a8a5d0fb74af3dd",
+  "status": "suspended",
+  "title": "perf-fix: cache chains.json in useIsOriginalNativeTokenSymbol (CRITICAL)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415697,
+  "updated_at": 1789417518,
+  "is_archived": false,
+  "acus_consumed": 0.22644347409127227,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "mock000000000000000000000000000001",
+  "url": "https://app.devin.ai/sessions/mock000000000000000000000000000001",
+  "status": "suspended",
+  "title": "perf-fix: MOCK session with PR (HIGH)",
+  "tags": [
+   "ads-performance-fix",
+   "finding:sfind-mock0000000000000000000000000001",
+   "scan:scan-c0e88ea177ef41159fe54068c246c589",
+   "severity:high"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415802,
+  "updated_at": 1789417626,
+  "is_archived": false,
+  "acus_consumed": 0.42,
+  "pull_requests": [
+   {
+    "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/4242",
+    "pr_state": "open"
+   }
+  ],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": {
+   "record_version": 1,
+   "finding_id": "sfind-mock0000000000000000000000000001",
+   "scan_id": "scan-c0e88ea177ef41159fe54068c246c589",
+   "repo": "COG-GTM/metamask-mobile",
+   "severity": "high",
+   "category": "rendering",
+   "title": "Memoize collectibles filter to stop NFT metadata refetch per render",
+   "issue": "useCollectibles re-filters the full NFT list on every render of the wallet tab, producing a new array identity each time. The downstream useEffect keyed on that array refetches NFT metadata for all owned collectibles (~40 requests per render on a 200-item wallet in the perf-scan telemetry).",
+   "suggested_improvement": "Wrap the owned-collectibles filter in useMemo keyed on the source list and selected address so the array identity is stable between renders; the metadata effect then only fires when ownership actually changes. Expected: network requests per wallet-tab render drop from ~40 to 0 on unchanged state.",
+   "additional_context": "Covered by existing CollectiblesList unit tests plus one new test asserting referential stability. No behavior change when the list mutates. Rollback: revert the single useMemo. Follow-up: the same pattern exists in useTokenList.",
+   "files": [
+    "app/components/hooks/useCollectibles.ts",
+    "app/components/UI/CollectiblesList/CollectiblesList.tsx"
+   ],
+   "status": "pr_opened",
+   "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/4242",
+   "blocked_reason": null
+  },
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "mock000000000000000000000000000002",
+  "url": "https://app.devin.ai/sessions/093b89e5fe8640a19c7f98f76cd7cb9b",
+  "status": "running",
+  "title": "perf-fix: MOCK running session (should be hidden by default)",
+  "tags": [
+   "ads-performance-fix"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415802,
+  "updated_at": 1789417631,
+  "is_archived": false,
+  "acus_consumed": 0.18993624386946162,
+  "pull_requests": [],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-4b42500880154b7caf09a4d676dca011",
+  "structured_output": null,
+  "devin_mode": "normal",
+  "status_detail": null,
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "mock000000000000000000000000000003",
+  "url": "https://app.devin.ai/sessions/mock000000000000000000000000000003",
+  "status": "suspended",
+  "title": "perf-fix: MOCK merged PR — batch token balance polling (CRITICAL)",
+  "tags": [
+   "ads-performance-fix",
+   "finding:sfind-mock0000000000000000000000000003",
+   "scan:scan-c0e88ea177ef41159fe54068c246c589",
+   "severity:critical"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415900,
+  "updated_at": 1789417700,
+  "is_archived": false,
+  "acus_consumed": 0.61,
+  "pull_requests": [
+   {
+    "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/4243",
+    "pr_state": "merged"
+   }
+  ],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-c28010aa370a48b4929d56304f2c70aa",
+  "structured_output": {
+   "record_version": 1,
+   "finding_id": "sfind-mock0000000000000000000000000003",
+   "scan_id": "scan-c0e88ea177ef41159fe54068c246c589",
+   "repo": "COG-GTM/metamask-mobile",
+   "severity": "critical",
+   "category": "network",
+   "title": "Batch token balance polling into one multicall per interval",
+   "issue": "TokenBalancesController issues one eth_call per tracked token every 2s; on a 60-token account that is 30 RPC requests/second while the wallet is in the foreground.",
+   "suggested_improvement": "Use the existing multicall helper to fetch all balances in one request per interval and keep per-token results keyed by address. Expected: ~60x fewer RPC calls per poll with identical state shape.",
+   "additional_context": "Existing TokenBalancesController tests pass; one test added for the batched path. Rollback: revert the single controller change.",
+   "files": [
+    "app/core/Engine/controllers/TokenBalancesController.ts"
+   ],
+   "status": "pr_opened",
+   "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/4243",
+   "blocked_reason": null
+  },
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "mock000000000000000000000000000004",
+  "url": "https://app.devin.ai/sessions/mock000000000000000000000000000004",
+  "status": "suspended",
+  "title": "perf-fix: MOCK draft PR — lazy-load QR scanner module (HIGH)",
+  "tags": [
+   "ads-performance-fix",
+   "finding:sfind-mock0000000000000000000000000004",
+   "scan:scan-c0e88ea177ef41159fe54068c246c589",
+   "severity:high"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415950,
+  "updated_at": 1789417750,
+  "is_archived": false,
+  "acus_consumed": 0.33,
+  "pull_requests": [
+   {
+    "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/4244",
+    "pr_state": "draft"
+   }
+  ],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-c28010aa370a48b4929d56304f2c70aa",
+  "structured_output": {
+   "record_version": 1,
+   "finding_id": "sfind-mock0000000000000000000000000004",
+   "scan_id": "scan-c0e88ea177ef41159fe54068c246c589",
+   "repo": "COG-GTM/metamask-mobile",
+   "severity": "high",
+   "category": "startup",
+   "title": "Lazy-load the QR scanner module off the startup path",
+   "issue": "The QR scanner (and its native camera bindings) is imported statically from the root navigator, adding ~180ms to cold start even for users who never scan.",
+   "suggested_improvement": "Switch the navigator entry to React.lazy with a Suspense fallback so the module loads on first navigation to the scanner screen. Expected: cold-start JS bundle evaluation drops by ~180ms.",
+   "additional_context": "Draft until the Suspense fallback gets design sign-off; behavior on the scanner screen itself is unchanged. Rollback: restore the static import.",
+   "files": [
+    "app/components/Nav/Main/index.tsx"
+   ],
+   "status": "pr_opened",
+   "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/4244",
+   "blocked_reason": null
+  },
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "mock000000000000000000000000000005",
+  "url": "https://app.devin.ai/sessions/mock000000000000000000000000000005",
+  "status": "running",
+  "title": "perf-fix: MOCK awaiting instructions — running but parked (HIGH)",
+  "tags": [
+   "ads-performance-fix",
+   "finding:sfind-mock0000000000000000000000000004",
+   "scan:scan-c0e88ea177ef41159fe54068c246c589",
+   "severity:high"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789415950,
+  "updated_at": 1789417750,
+  "is_archived": false,
+  "acus_consumed": 0.33,
+  "pull_requests": [
+   {
+    "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/4245",
+    "pr_state": "open"
+   }
+  ],
+  "parent_session_id": "520868e8210544f185c50ddf54d68d10",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "automation",
+  "automation_id": "auto-c28010aa370a48b4929d56304f2c70aa",
+  "structured_output": {
+   "record_version": 1,
+   "finding_id": "sfind-mock0000000000000000000000000005",
+   "scan_id": "scan-c0e88ea177ef41159fe54068c246c589",
+   "repo": "COG-GTM/metamask-mobile",
+   "severity": "high",
+   "category": "startup",
+   "title": "Awaiting instructions fixture",
+   "issue": "The QR scanner (and its native camera bindings) is imported statically from the root navigator, adding ~180ms to cold start even for users who never scan.",
+   "suggested_improvement": "Switch the navigator entry to React.lazy with a Suspense fallback so the module loads on first navigation to the scanner screen. Expected: cold-start JS bundle evaluation drops by ~180ms.",
+   "additional_context": "Draft until the Suspense fallback gets design sign-off; behavior on the scanner screen itself is unchanged. Rollback: restore the static import.",
+   "files": [
+    "app/components/Nav/Main/index.tsx"
+   ],
+   "status": "pr_opened",
+   "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/4245",
+   "blocked_reason": null
+  },
+  "devin_mode": "normal",
+  "status_detail": "waiting_for_user",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ },
+ {
+  "session_id": "2a007fa4e08948bdba09a7eabe59b5cd",
+  "url": "https://app.devin.ai/sessions/2a007fa4e08948bdba09a7eabe59b5cd",
+  "status": "suspended",
+  "title": "perf-fix: ENS reverse-lookup cache key mismatch in doENSReverseLookup (HIGH)",
+  "tags": [
+   "ads-performance-fix",
+   "finding:sfind-ef01c2d3f4b24517b80cd756fd80f346",
+   "scan:scan-c0e88ea177ef41159fe54068c246c589",
+   "severity:high",
+   "round-trip-test",
+   "agent:devin-rs"
+  ],
+  "playbook_id": null,
+  "user_id": "code-scan-service",
+  "org_id": "org_69IXJFLrljx8zSAw",
+  "created_at": 1789436944,
+  "updated_at": 1789437475,
+  "is_archived": false,
+  "acus_consumed": 0,
+  "pull_requests": [
+   {
+    "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/1746",
+    "pr_state": "open"
+   }
+  ],
+  "parent_session_id": "01e3dfc398b54718b90d75704c867c6f",
+  "child_session_ids": [],
+  "service_user_id": null,
+  "category": "refactoring_and_optimization",
+  "subcategory": "Other",
+  "origin": "api",
+  "automation_id": null,
+  "structured_output": {
+   "repo": "COG-GTM/metamask-mobile",
+   "files": [
+    "app/util/ENSUtils.js",
+    "app/util/ENSUtils.test.ts"
+   ],
+   "issue": "doENSReverseLookup in app/util/ENSUtils.js read ENSCache.cache with key chainId + address ('0x1' + addr) while both the positive and negative result writes (and getCachedENSName) use networkId + address ('1' + addr via CHAIN_ID_TO_NETWORK_ID), so the 1-hour cache never produced a hit and every call paid 1-2 ENS JSON-RPC round trips (ens.reverse then ens.lookup). The heaviest caller, useAccounts.getAccounts, re-runs on every balance/market-data/account-tracker poll (~20-30 s) and sequentially looks up every account, and is mounted in Browser, each TabThumbnail, AccountSelector, AccountConnect and AccountPermissions, so ~10 accounts and a few tabs produce roughly 40-80 redundant ENS RPCs per poll cycle. No production RPC telemetry was reachable for this fork; volume is inferred from code, while the deterministic cache miss is demonstrated by unit tests that fail on main.",
+   "title": "Fix ENS reverse-lookup cache read key so the 1h ENSCache actually hits",
+   "pr_url": "https://github.com/COG-GTM/metamask-mobile/pull/1746",
+   "status": "pr_opened",
+   "scan_id": "scan-c0e88ea177ef41159fe54068c246c589",
+   "category": "cache-misuse",
+   "severity": "high",
+   "finding_id": "sfind-ef01c2d3f4b24517b80cd756fd80f346",
+   "blocked_reason": null,
+   "record_version": 1,
+   "additional_context": "Tests: added a doENSReverseLookup suite in app/util/ENSUtils.test.ts (cache write key, repeated lookups issue a single reverse+lookup, pre-seeded networkId entry served with zero RPCs, negative-result caching, TTL expiry re-query, no cross-chain hit); yarn jest app/util/ENSUtils.test.ts passes 14/14 with the fix and 3 of the new tests fail on main. eslint and prettier clean on both files; tsc reports no errors in ENSUtils.*. Guardrails to watch: ENS names in account list/wallet header unchanged, no ENS name displayed on non-mainnet chains, no new Sentry errors from ENSUtils/useAccounts; primary metric is mainnet ENS eth_call volume per foreground minute. Risk: reverse-record changes on-chain now take up to 1 h to appear, which is the module's documented intent. Rollback: revert the single commit. Follow-up (separate finding, not touched): parallelise/dedupe the useAccounts reverse-lookup fan-out and migrate to the core ENS controller. Pre-existing local env issues unrelated to this change: eslint rule @typescript-eslint/no-parameter-properties missing for all TS files on main; AccountFromToInfoCard.test.tsx fails to load on main.",
+   "suggested_improvement": "Compute networkId = CHAIN_ID_TO_NETWORK_ID[chainId] before the cache read and read ENSCache.cache[networkId + address], matching the write sites and getCachedENSName; no other logic changed. Results are identical because the same reverse/lookup path populates the same entries and non-mainnet chains still map to an unwritten key and are short-circuited by the existing ENS_SUPPORTED_CHAIN_IDS guard, so no name can leak across chains and negative-result caching semantics are unchanged. Expected effect: ENS reverse/lookup RPCs per account drop from 1-2 per poll cycle per mounted useAccounts to about 1-2 per hour, i.e. a >=90% reduction in steady state."
+  },
+  "devin_mode": "normal",
+  "status_detail": "inactivity",
+  "security_profile": {
+   "selection": "inherit",
+   "profile_id": null
+  }
+ }
+]

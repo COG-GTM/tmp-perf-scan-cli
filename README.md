@@ -7,7 +7,7 @@ Terminal UI for managing the Devin sessions created by the performance-scan reme
 | Dependency | Why | Check |
 | --- | --- | --- |
 | Node.js ≥ 22 | runtime (`engines.node`) | `node --version` |
-| pnpm | install / run scripts | `pnpm --version` |
+| pnpm | install / run scripts (pnpm 10; see Setup and Commands for pnpm 11+) | `pnpm --version` |
 | `git` | Deploy / Checkout run `git fetch origin pull/<n>/head` → `pr-<n>` (no GitHub CLI needed) | `git --version` |
 | `devin` CLI, signed in | Deploy runs `devin --prompt-file …` in the checked-out repo; its login is separate from the API key below | `devin --version` |
 | A local clone of the target repo (the galaxy repo) | Deploy / Checkout run inside the clone mapped to the PR's `owner/repo`; its `origin` must match | — |
@@ -25,6 +25,8 @@ Run-time npm packages (`ink`, `ink-spinner`, `open`, `react`) are installed by `
    pnpm run dev            # first run opens the setup wizard (org id → API key → optional steps)
    ```
 
+   On pnpm 11+, `pnpm install` fails with `ERR_PNPM_IGNORED_BUILDS` for `esbuild`; run `pnpm install --config.strictDepBuilds=false` instead.
+
    `pnpm run dev --mock` runs against `fixtures/` without any credentials.
 
 3. **Organization id** — `org_…`. Pasting a URL that contains `/organizations/<id>` also works.
@@ -40,9 +42,11 @@ Config lives in `.cou-ads-perf/config.json` (mode 600, gitignored). Environment 
 pnpm dev                      # TUI
 pnpm dev list [--json]        # print sessions and exit
 pnpm dev setup                # re-run Setup
-pnpm typecheck && pnpm build  # dist/cli.js
+pnpm typecheck && pnpm build  # dist/cli.js (required before linking globally)
 pnpm test
-pnpm link --global            # expose the `cou-ads-perf` command
+pnpm setup                    # one-time: configure pnpm global bin dir (reload shell after)
+pnpm link --global            # pnpm 10: expose the `cou-ads-perf` command (run `pnpm build` first)
+pnpm add -g .                 # pnpm 11+: expose the `cou-ads-perf` command (run `pnpm build` first)
 ```
 
 See `AGENTS.md` for the code layout and the cloud ↔ local workflow.

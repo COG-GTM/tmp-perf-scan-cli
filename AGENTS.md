@@ -4,11 +4,11 @@ Ink (React) TUI for managing tagged Devin cloud sessions: browse the ones with a
 
 ## Commands
 
-- `pnpm install` — install (Node ≥ 22, pnpm)
+- `pnpm install` — install (Node ≥ 22, pnpm 10; on pnpm 11+, run `pnpm install --config.strictDepBuilds=false` to bypass `ERR_PNPM_IGNORED_BUILDS` for `esbuild`)
 - `pnpm dev [args]` — run from source via tsx (e.g. `pnpm dev --mock`, `pnpm dev list --json`)
 - `pnpm typecheck` / `pnpm build` — tsc; build emits `dist/` (bin: `dist/cli.js`)
 - `pnpm test` — `node:test` suites in `test/` (includes a real-git checkout E2E against a temp bare repo)
-- `pnpm link --global` — expose the `cou-ads-perf` command
+- `pnpm setup` (one-time, then reload shell) + `pnpm build` + `pnpm link --global` (pnpm 10) or `pnpm add -g .` (pnpm 11+) — expose the `cou-ads-perf` command
 
 ## Layout
 
